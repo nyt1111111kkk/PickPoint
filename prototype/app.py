@@ -19,7 +19,7 @@ def menu(title, actions):
         print(f"\n── {title} ──")
         for i, (label, _) in enumerate(actions, 1):
             print(i, label)
-        print("0 Назад" if title != "Самосбор" else "0 Выход")
+        print("0 Назад" if title != "PickPoint" else "0 Выход")
         try:
             choice = number("Ваш выбор")
             if choice == 0:
@@ -96,7 +96,7 @@ if __name__ == "__main__":
     print("Демонстрационные профили без паролей.")
     print("Без сохранения." if args.demo else f"Данные сохраняются в {DB.name}.")
     try:
-        menu("Самосбор", [("Посетитель", lambda: visitor_menu(db)),
+        menu("PickPoint", [("Посетитель", lambda: visitor_menu(db)),
                           ("Фермер", lambda: farmer_menu(db))])
     except (EOFError, KeyboardInterrupt):
         print()
