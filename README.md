@@ -10,7 +10,7 @@
 | Автор | Ануров Владислав Михайлович |
 | Группа | ДЭ-25-24 |
 | Формат | Индивидуальный проект. Анализ, проектирование, разработка и тестирование |
-| Репозиторий | [berry-booking](https://github.com/nyt1111111kkk/berry-booking) |
+| Репозиторий | [PickPoint](https://github.com/nyt1111111kkk/PickPoint) |
 | Этап | Проектирование веб-системы и консольный прототип бронирования |
 | Документация обновлена | 24 декабря 2026 г. |
 
@@ -59,8 +59,8 @@
 Клонируйте репозиторий:
 
 ```bash
-git clone https://github.com/nyt1111111kkk/berry-booking.git
-cd berry-booking
+git clone https://github.com/nyt1111111kkk/PickPoint.git
+cd PickPoint
 ```
 
 Для запуска приложения с демонстрационными данными выполните:
